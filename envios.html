@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelitos Chikis</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+    <script src="app.js"></script>
+</head>
+<body>
+    <!-- Encabezado y menú de navegación -->
+    <header class="header">
+        <div class="logo">
+            <img src="img/logo.png" class="logo-img">
+            <h2>Pastelitos</h2>
+            <h2>Chikis</h2>
+            <a><p style="font-family: Castellar;">¡LA AVENTURA COMIENZA AQUI!</p></a>
+        </div>
+        <button class="boton-carrito"><a href="index.html?carrito=true"><svg viewBox="0 -2.55 20.095 20.095"><path id="Path_13" data-name="Path 13" d="M437.249,829.36a1.874,1.874,0,0,0,1.72,1.633H447.1c.9,0,1.24-.72,1.626-1.633l1.93-4.382H440l-.136-.964h12.2l-2.262,5.346c-.678,1.556-1.213,2.66-2.709,2.66h-8.128a2.664,2.664,0,0,1-2.71-2.66l-.8-7.36h-3.484v-1h4.406Zm1.225,3.64a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,438.474,833Zm-.531,1.969h1V834h-1ZM446.474,833a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,446.474,833Zm-.531,1.969h1V834h-1Z" transform="translate(-431.973 -821)"/></svg></a></button>
+    </header>
+	<nav class="nav">
+        <label class="nav_toggle">
+            <input type="checkbox" id="menu-input" class="nav_input">
+        </label>
+		<ul class="nav_ul">
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="Nosotros.html">Nosotros</a></li>
+			<li><as href="envios.html">Envío</as></li>
+			<li><a href="sugerencias.html">Sugerencias</a></li>
+            
+</li>
+		</ul>
+	</nav>
+    <section id="envio" class="section">
+        <h2 class="section-title">Servicio de Envío</h2>
+    </section>
+
+<div class="pedido">
+    <form class="datos" id="pedidooo">
+    <section>
+  <h2>Información de contacto</h2>
+  <p>
+    <label for="name">
+      <span>Nombre:</span>
+      <strong><abbr title="required">*</abbr></strong>
+    </label>
+        <input type="text" id="name" name="name" required placeholder="Nombre completo"/>
+  </p>
+  <p>
+    <label for="mail">
+      <span>Correo electrónico:</span>
+      <strong><abbr title="required">*</abbr></strong>
+    </label>
+    <input type="email" id="email" name="email" required placeholder="Asegurese de escribirla bien para que le llegue su reporte!"/>
+    <label for="simple">
+      <span>Municipio:</span>
+      <strong><abbr title="required">*</abbr></strong>
+      <select id="simple" name="simple" required>
+    </label>
+        <option>Reynosa</option>
+        <option>Matamoros</option>
+        <option>Río Bravo</option>
+        <option>Miguel Alemán</option>
+    </select>
+    <label for="dir">
+        <span>Dirección:</span>
+        <strong><abbr title="required">*</abbr></strong>
+        <input type="text" id="dir" name="dir" required placeholder="incluya colonia, calle y número de casa"/>
+    </label>
+    <label for="tel">
+        <span>Teléfono de contacto:</span>
+        <strong><abbr title="required">*</abbr></strong>
+        <input type="tel" id="tel" name="tel" required/>
+    </label>
+    <label for="fecha">
+        <span>Fecha de envío:</span>
+        <strong><abbr title="required">*</abbr></strong>
+    <input type="date" id="fecha" name="fecha" required>
+    <script>
+        const inputFecha = document.getElementById("fecha");
+        const hoy = new Date();
+        const min = hoy.toISOString().split("T")[0];
+        const maxDate = new Date(hoy);
+        maxDate.setMonth(maxDate.getMonth() + 7);
+        const max = maxDate.toISOString().split("T")[0];
+        inputFecha.min = min;
+        inputFecha.max = max;
+        inputFecha.value = min;
+    </script>
+    </label>
+<label for="myDate">Hora:<strong><abbr title="required">*</abbr></strong></label>
+
+<input
+    type="time"
+    name="myDate"
+    min="09:00"
+    max="19:00"
+    step="1800"
+    id="myDate"
+    required
+/>
+<label>Productos a comprar:</label>
+  </p>
+</section>
+
+        <div id="resumenPedido"></div>
+        <h2 id="totalPedido"></h2>
+        <button type="submit" class="botcomp">Confirmar mi pedido</button>
+    </div>
+    </form>
+
+    <footer>
+        <p>&copy; 2026 Pastelitos Chikis - Reynosa, Tamaulipas</p>
+        <p>Teléfono: (899) 6547819| Correo: contacto@pastelitoschikis.com</p>
+    </footer>
+<script>
+let resumen = document.getElementById("resumenPedido");
+
+let total = 0;
+
+for(let i = 0; i < carrito.length; i++){
+
+    let precio =
+    parseInt(carrito[i].precio.replace(/[^0-9]/g,''));
+
+    resumen.innerHTML += `
+        <div class="producto-envio">
+            <ul>
+                <li><h3>${carrito[i].titulo}</h3></li>
+                <li><p>Cantidad: ${carrito[i].cantidad}</p></li>
+                <li><p>Precio unitario: ${carrito[i].precio}</p></li>
+            </ul>
+        </div>
+    `;
+
+    total += (precio * carrito[i].cantidad);
+document.getElementById("totalPedido").innerHTML =
+`
+Subtotal: $${total} MXN<br>
+Costo de envío: $80 MXN<br>
+Total: $${total + 80} MXN
+`;
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init("AgFfDiEMf9vbC_Khu");
+</script>
+</body>
+
+</html>

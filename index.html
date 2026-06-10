@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelitos Chikis</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+    <script src="app.js"></script>
+</head>
+<body>
+    <!-- Encabezado y menú de navegación -->
+    <header class="header">
+        <div class="logo">
+            <img src="img/logo.png" class="logo-img">
+            <h2>Pastelitos</h2>
+            <h2>Chikis</h2>
+            <a><p>¡LA AVENTURA COMIENZA AQUI!</p></a>
+        </div>
+        <button class="boton-carrito" onclick="abrirCarrito()"><svg viewBox="0 -2.55 20.095 20.095">
+        <path id="Path_13" data-name="Path 13" d="M437.249,829.36a1.874,1.874,0,0,0,1.72,1.633H447.1c.9,0,1.24-.72,1.626-1.633l1.93-4.382H440l-.136-.964h12.2l-2.262,5.346c-.678,1.556-1.213,2.66-2.709,2.66h-8.128a2.664,2.664,0,0,1-2.71-2.66l-.8-7.36h-3.484v-1h4.406Zm1.225,3.64a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,438.474,833Zm-.531,1.969h1V834h-1ZM446.474,833a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,446.474,833Zm-.531,1.969h1V834h-1Z" transform="translate(-431.973 -821)"/></svg> (<span id="contadorCarrito">0</span>)</button>
+    </header>
+	<nav class="nav">
+        <label class="nav_toggle">
+            <input type="checkbox" id="menu-input" class="nav_input">
+        </label>
+		<ul class="nav_ul">
+			<li><as href="index.html">Inicio</as></li>
+			<li><a href="Nosotros.html">Nosotros</a></li>
+			<li><a href="envios.html">Envío</a></li>
+			<li><a href="sugerencias.html">Sugerencias</a></li>
+            
+</li>
+		</ul>
+	</nav>
+
+<section id="menu" class="section">
+
+    <h2 class="section-title">Nuestro Menú</h2>
+
+    <div class="menu-grid">
+
+        <div class="menu-card">
+
+            <button onclick="mostrarSeccion(
+            'img/Chicuelito.jpeg',
+            'Chicuelito',
+            'Pastel individual con topping y fruta fresca',
+            'Pastel individual elaborado con base esponjosa, cubierto con crema batida, mezcla de nueces troceadas y decorado con un corazón de fruta roja fresca (fresa), con un toque de sabor natural y frutal. ',
+            '$80 MXN'
+            )">
+
+                <img src="img/Chicuelito.jpeg">
+
+            </button>
+
+            <h3 class="precio-chicuelito">Chicuelito</h3>
+
+            <p>Pastel individual con topping y fruta fresca</p>
+
+            <p><strong>$80 MXN</strong></p>
+
+        </div>
+
+        <div class="menu-card">
+
+            <button onclick="mostrarSeccion(
+            'img/Chiquis.jpeg',
+            'Chiquis',
+            'Delicioso pastelito individual con cobertura',
+            'Pastelito individual pequeño de chocolate, con textura suave y húmeda, cubierto con una capa de crema o glasa y adornado con una fruta roja entera (fresa) en el centro, con sabor intenso a cacao y cobertura suave. Precio: $60 MXN.',
+            '$60 MXN'
+            )">
+
+                <img src="img/Chiquis.jpeg">
+
+            </button>
+
+            <h3 class="precio-chiquis">Chiquis</h3>
+
+            <p>Delicioso pastelito individual con cobertura</p>
+
+            <p><strong>$60 MXN</strong></p>
+
+        </div>
+
+        <div class="menu-card">
+
+            <button onclick="mostrarSeccion(
+            'img/Kiwin.jfif',
+            'Kiwin',
+            'Pastelito de 3 leches con kiwi y manzana',
+            'Pastelito de 3 leches (elaborado con la mezcla de leches evaporada, condensada y crema), con base esponjosa empapada en la mezcla, decorado con rodajas de kiwi y trozos de manzana fresca sobre una capa de crema, con sabores suaves y frutales.',
+            '$100 MXN'
+            )">
+
+                <img src="img/Kiwin.jfif">
+
+            </button>
+
+            <h3 class="precio-chicuelita">Kiwin</h3>
+
+            <p>Pastelito de 3 leches con kiwi y manzana</p>
+
+            <p><strong>$100 MXN</strong></p>
+
+        </div>
+        <div class="menu-card">
+
+    <button onclick="mostrarSeccion(
+    'img/Pequeñin.jpeg',
+    'Pequeñin',
+    'Pastel mediano con abundante fruta y topping',
+    'Pastel de tamaño mediano, con base crujiente o de masa, cubierto con una capa generosa de crema y adornado con abundante fruta fresca variada (fresas, trozos de frutos rojos y otros ingredientes), con mezcla de texturas y sabores dulces y frutales.',
+    '$200 MXN'
+    )">
+
+        <img src="img/Pequeñin.jpeg">
+
+    </button>
+
+    <h3 class="precio-pequenin">Pequeñin</h3>
+
+    <p>Pastel mediano con abundante fruta y topping</p>
+
+    <p><strong>$200 MXN</strong></p>
+
+</div>
+
+
+<div class="menu-card">
+
+    <button onclick="mostrarSeccion(
+    'img/Chicuelita.jpeg',
+    'Chicuelita',
+    'Juego de 4 pastelitos con cobertura cremosa',
+    'Porciones individuales con base esponjosa, cubiertos con diferentes tipos de coberturas: crema batida, crema de queso, trozos de nuez y decoraciones con fruta, presentados en caja, con sabores y texturas variadas.',
+    '$370 MXN'
+    )">
+
+        <img src="img/Chicuelita.jpeg">
+
+    </button>
+
+    <h3 class="precio-chicuelita">Chicuelita</h3>
+
+    <p>Juego de 4 pastelitos con cobertura cremosa</p>
+
+    <p><strong>$370 MXN</strong></p>
+
+</div>
+
+
+<div class="menu-card">
+
+    <button onclick="mostrarSeccion(
+    'img/Crucin.jfif',
+    'Crucin',
+    'Pastelitos de vainilla con relleno de mango y obleas',
+    'Pequeñas porciones ligeras y esponjosas, elaboradas con merengue suave y decoradas con toques de color y detalles dulces, con textura aireada y sabor dulce.',
+    '$280 MXN'
+    )">
+
+        <img src="img/Crucin.jfif">
+
+    </button>
+
+    <h3 class="precio-chiquis">Crucin</h3>
+
+    <p>Pastelitos de vainilla con relleno de mango y obleas</p>
+
+    <p><strong>$280 MXN</strong></p>
+
+</div>
+
+<div class="menu-card">
+
+    <button onclick="mostrarSeccion(
+    'img/Quequin.jfif',
+    'Quequin',
+    'Cupcakes de vainilla con relleno de fresa',
+    ' Lotes de porciones pequeñas, con base esponjosa, cubiertas con crema batida, decoradas con frutos rojos frescos (fresas, frambuesas) y pequeños detalles de azúcar o glasa, con combinación de sabores cremosos y frutales.',
+    '$570 MXN'
+    )">
+
+        <img src="img/Quequin.jfif">
+
+    </button>
+
+    <h3 class="precio-chicuelito">Quequin</h3>
+
+    <p>Cupcakes de vainilla con relleno de fresa</p>
+
+    <p><strong>$570 MXN</strong></p>
+
+</div>
+
+<div class="menu-card">
+
+    <button onclick="mostrarSeccion(
+    'img/Fresin.jfif',
+    'Fresin',
+    'Pastel mediano de 3 leches con abundante fresa',
+    'Pastel de tamaño mediano, con base esponjosa o crujiente, cubierto con una capa de crema y decorado de forma generosa con rebanadas de fresa fresca, con sabor dulce y ácido equilibrado, y texturas suaves y crujientes.',
+    '$400 MXN'
+    )">
+
+        <img src="img/Fresin.jfif">
+
+    </button>
+
+    <h3 class="precio-pequenin">Fresin</h3>
+
+    <p>Pastel mediano de 3 leches con abundante fresa fresca</p>
+    <p></p>
+    <p><strong>$400 MXN</strong></p>
+
+</div>
+
+    </div>
+
+</section>
+
+
+<div id="seccion2">
+
+    <img id="imagenProducto">
+
+    <button class="boton-cerrar" onclick="cerrarSeccion()">
+        ✖ Cerrar
+    </button>
+
+    <div class="info-producto">
+
+        <h2 id="tituloProducto"></h2>
+
+        <p id="descripcionProducto"></p>
+
+        <p id="precioProducto"></p>
+        <button class="boton-comprar" onclick="agregarAlCarrito(), cerrarSeccion()">
+        Agregar al carrito
+        </button>
+    </div>
+
+</div>
+<div id="carritoCompleto">
+
+    <button class="boton-cerrar" onclick="cerrarCarrito()">
+        ✖ Cerrar
+    </button>
+    
+    <h1>🛒 Tu Carrito</h1>
+
+    <div id="listaCarrito"></div>
+
+    <h2 id="totalCarrito">
+        Total: $0 MXN
+    </h2>
+    <ul id="listbot" class="listabot">
+    <li id="listbot"><button id="botped" class="boton-pedido" onclick="irAEnvios()">Continuar con el pedido</button>
+    <li id="listbot"><button id="botlimp" class="boton-limpiar" onclick="limpiarcarrito()">Vaciar el carrito</button>
+    </ul>
+    <div id="vacio">
+        <p>No hay nada por aquí aún, arregla eso chikitin!</p>
+    </div>
+</div>
+    <footer>
+        <p>&copy; 2026 Pastelitos Chikis - Reynosa, Tamaulipas</p>
+        <p>Teléfono: (899) 6547819| Correo: contacto@pastelitoschikis.com</p>
+    </footer>
+</body>
+</html>

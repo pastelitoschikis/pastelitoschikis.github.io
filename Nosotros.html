@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelitos Chikis</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+    <script src="app.js"></script>
+</head>
+<body>
+    <!-- Encabezado y menú de navegación -->
+    <header class="header">
+        <div class="logo">
+            <img src="img/logo.png" class="logo-img">
+            <h2>Pastelitos</h2>
+            <h2>Chikis</h2>
+            <a><p>¡LA AVENTURA COMIENZA AQUI!</p></a>
+        </div>
+        <button class="boton-carrito" onclick="abrirCarrito()"><svg viewBox="0 -2.55 20.095 20.095">
+        <path id="Path_13" data-name="Path 13" d="M437.249,829.36a1.874,1.874,0,0,0,1.72,1.633H447.1c.9,0,1.24-.72,1.626-1.633l1.93-4.382H440l-.136-.964h12.2l-2.262,5.346c-.678,1.556-1.213,2.66-2.709,2.66h-8.128a2.664,2.664,0,0,1-2.71-2.66l-.8-7.36h-3.484v-1h4.406Zm1.225,3.64a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,438.474,833Zm-.531,1.969h1V834h-1ZM446.474,833a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,446.474,833Zm-.531,1.969h1V834h-1Z" transform="translate(-431.973 -821)"/></svg> (<span id="contadorCarrito">0</span>)</button>
+    </header>
+	<nav class="nav">
+        <label class="nav_toggle">
+            <input type="checkbox" id="menu-input" class="nav_input">
+        </label>
+		<ul class="nav_ul">
+			<li><a href="index.html">Inicio</a></li>
+			<li><as href="Nosotros.html">Nosotros</as></li>
+			<li><a href="envios.html">Envío</a></li>
+			<li><a href="sugerencias.html">Sugerencias</a></li>
+		</ul>
+	</nav>
+    <!-- Sección de inicio -->
+    <section id="inicio" class="hero">
+        <h2 class="hero-title">Pastelitos Chiquis ✨</h2>
+        <p class="hero-subtitle">Compra pastelitos de pastelitos chiquii ❤️ Tenemos mucha variedad</p>
+    </section>
+    <!-- Sección Nuestra Historia -->
+    <section id="historia" class="section">
+        <h2 class="section-title">Nuestra Historia</h2>
+        <div class="historia-container">
+            <!-- Imagen de Pequeñin del flyer para la historia -->
+            <div class="historia-img">
+                <img src="img/Mami.jfif" Alt="Pastel Pequeñin de Pastelitos Chikis">
+            </div>
+            <div class="historia-text">
+                <p>En 2021, una señora de Reynosa llamada  Rosa Maria decidio compartir su pasión por la repostería con el mundo. Lo que comenzó como un pequeño emprendimiento en el garaje de la casa, hoy se ha convertido en "Pastelitos Chikis" – el lugar favorito de la ciudad para disfrutar de pasteles hechos con ingredientes frescos y mucho cariño.</p>
+                <br>
+                <p>Nuestro compromiso es mantener la calidad y el sabor casero que nos caracteriza, adaptándonos siempre a las preferencias de nuestros clientes y creando nuevas creaciones dulces que alegren cada celebración.</p>
+            </div>
+        </div>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script>
+       // Paleta de colores pasteles dulces
+       tailwind.config = {
+           theme: {
+               extend: {
+                   colors: {
+                       pastel: {
+                           rosa: '#FFE6EC',
+                           rosaOscuro: '#F8C8DC',
+                           durazno: '#FFE5D9',
+                           menta: '#E0F4E9',
+                           lavanda: '#E5E0FF',
+                           texto: '#7A5C61',
+                           resaltado: '#D8A7B1'
+                       },
+                   },
+                   fontFamily: {
+                       dulce: ['"Playfair Display"', 'serif'],
+                       cuerpo: ['"Nunito"', 'sans-serif'],
+                   },
+               }
+           }
+       }
+</script>
+<style type="text/tailwindcss">
+       @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+       .sombra-dulce {
+           box-shadow: 0 8px 20px rgba(216, 167, 177, 0.15);
+       }
+       .borde-decorado {
+           border: 2px solid transparent;
+           background-clip: padding-box, border-box;
+           background-origin: padding-box, border-box;
+           background-image: linear-gradient(to bottom, #FFE6EC, #FFE5D9), linear-gradient(45deg, #F8C8DC, #E5E0FF);
+       }
+#AAA{
+border: 1px solid black;
+border-radius: 20px;
+margin: 3rem;
+}
+</style>
+<!-- CAJA DEL PROPÓSITO -->
+<div class="w-full ">
+<div class="bg-white/80 backdrop-blur-sm p-8 md:p-10" id="AAA">
+<!-- Adorno superior -->
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-white rounded-full p-3 shadow-md">
+<i class="fa fa-birthday-cake text-3xl text-pastel-resaltado"></i>
+</div>
+<!-- Título -->
+<h2 class="font-dulce text-[clamp(1.7rem,3vw,2.3rem)] font-bold text-center text-pastel-resaltado mt-4 mb-6">
+               Nuestro Propósito
+</h2>
+<!-- Texto del propósito -->
+<div class="font-cuerpo text-pastel-texto text-lg md:text-xl leading-relaxed text-center space-y-4">
+<p>
+                   En <span class="font-semibold text-pastel-resaltado">Tu Pastelería</span>, nuestro propósito es endulzar cada momento especial de tu vida, creando pasteles y postres artesanales hechos con amor, ingredientes de la más alta calidad y recetas que pasan de generación en generación.
+</p>
+<p>
+                   Queremos ser parte de tus celebraciones, desde los cumpleaños hasta los momentos más sencillos, llevando sabor, alegría y dulzura a cada mesa, porque creemos que cada día merece ser un poco más delicioso. 🧁💖
+</p>
+</div>
+<!-- Línea decorativa inferior -->
+<div class="flex justify-center gap-2 mt-8">
+<span class="w-8 h-1 rounded-full bg-pastel-rosaOscuro"></span>
+<span class="w-12 h-1 rounded-full bg-pastel-durazno"></span>
+<span class="w-8 h-1 rounded-full bg-pastel-lavanda"></span>
+</div>
+</div>
+</div>
+
+    </section>
+ 
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Pastelitos Chikis - Reynosa, Tamaulipas</p>
+        <p>Teléfono: (899) 6547819| Correo: contacto@pastelitoschikis.com</p>
+    </footer>
+</body>
+</html>
